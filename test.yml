@@ -1,9 +1,13 @@
 ---
-- hosts: all
+- name: Testing andrewrothstein.logstash
+  hosts: all
   roles:
     - role: '{{ playbook_dir }}'
   tasks:
-    - command: /usr/local/logstash/bin/logstash --version
+    - name: Executing 'logstash --version'
+      ansible.builtin.command: /usr/local/logstash/bin/logstash --version
+      changed_when: false
       register: logstash_test_output
-    - debug:
+    - name: Output from 'logstash --version'
+      ansible.builtin.debug:
         msg: '{{ logstash_test_output.stdout }}'
