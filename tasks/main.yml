@@ -29,6 +29,11 @@
         dest: '{{ logstash_tmp_tgz }}'
         checksum: '{{ logstash_checksum }}'
         mode: '644'
+        timeout: 120
+      register: logstash_download
+      until: logstash_download is succeeded
+      retries: 5
+      delay: 15
     - name: Installing andrewrothstein.unarchivedeps
       ansible.builtin.include_role:
         name: andrewrothstein.unarchivedeps
