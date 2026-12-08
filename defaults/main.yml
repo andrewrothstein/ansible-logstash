@@ -1,5 +1,5 @@
 ---
-logstash_ver: 9.5.7
+logstash_ver: 9.6.0
 logstash_mirror: https://artifacts.elastic.co/downloads/logstash
 logstash_parent_install_dir: /usr/local
 
@@ -223,3 +223,14 @@ logstash_checksums:
     darwin-aarch64: sha512:bb52f19826410ffdc8538fba41cf162c41899ff621705832cdae5e983a8925dc807c51287f8fae7164260df86800e9a51507715f67880c7759c0da2a158a7f49
     # https://artifacts.elastic.co/downloads/logstash/logstash-9.5.7-windows-x86_64.zip.sha512
     windows-x86_64: sha512:542c2f702c270c9965eb589fea7eada979951a19cb048265df3098994cc461855dfe2c2f7b049c2cfe3da22e8b1335c72e048f6ecd1598bac5bf514f0e3cf60c
+  '9.6.0':
+    # https://artifacts.elastic.co/downloads/logstash/logstash-9.6.0-linux-x86_64.tar.gz.sha512
+    linux-x86_64: sha512:9cdd563bd243e0f855f3cb232241fafb374cba668ec5a2be27f80038eaf7bf568f43fe8f388ed6fbbc5d6ff76ca40f86e812af3befe6c4add3da5b9584d93d24
+    # https://artifacts.elastic.co/downloads/logstash/logstash-9.6.0-linux-aarch64.tar.gz.sha512
+    linux-aarch64: sha512:aba5a0f303abdd188d01f58c325c3bbad6baaf778ed377a185cbf72489c0dc0dec0456150695565cf02cc0ce650c07c80b4e607e4ba6699d554ae8c29e56fa99
+    # https://artifacts.elastic.co/downloads/logstash/logstash-9.6.0-darwin-x86_64.tar.gz.sha512
+    darwin-x86_64: sha512:cfb9d8d66f22049e37148caf665e7c63e9786d1abfca4a8e47d6e20ac40b2bce37ff0faa61e0c6eb22d8193422493ee65af4b18990b6e2cbd494a12acc283558
+    # https://artifacts.elastic.co/downloads/logstash/logstash-9.6.0-darwin-aarch64.tar.gz.sha512
+    darwin-aarch64: sha512:04d518609146b9c1916bc8cc6471193e2402c53bd4297f6d935551050071e604f13167692f930e8069fa14c8272d624bb146a3871a016e4c0f83eefecc21f6cc
+    # https://artifacts.elastic.co/downloads/logstash/logstash-9.6.0-windows-x86_64.zip.sha512
+    windows-x86_64: sha512:0dd012e8ad7e31594f32543708a2e52f5983ea11adf9547ae9f656b5f30988324b2d358a5039e4700b3eb196ae894260f6daa62ef0806a2e7fc1166a82122193
