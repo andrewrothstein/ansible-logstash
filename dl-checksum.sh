@@ -39,6 +39,6 @@ dl_ver() {
     dl "$ver" windows x86_64 zip
 }
 
-for v in "${@:-9.5.7}"; do
+for v in "${@:-9.6.0}"; do
     dl_ver "$v"
 done
